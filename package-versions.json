@@ -1,12 +1,12 @@
 {
-  "fingerprint": "0e399680dfe757152a70a3466496b4a234df8397b4d9e375d33563a423756ce7",
-  "last_updated": "2026-11-22T09:38:27Z",
+  "fingerprint": "6ea4b8db58d4c0d76a43cab142b783be80c0b8a51ae1a65973bdcf6cf5d5aa7c",
+  "last_updated": "2026-11-29T10:08:32Z",
   "base_image": {
     "ref": "debian:trixie-slim",
-    "digest": "sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2"
+    "digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0"
   },
   "git_repositories": {
-    "ohmyzsh": "c0140703a53eb0d22be44f7bac318d0baacc927c",
+    "ohmyzsh": "e0fb74a8e229d63ad74f27f15dec8d93f2b64fee",
     "powerlevel10k": "50a35cc8d9f1488d18fb8aea6cddcfc31189cc9f",
     "zsh-autosuggestions": "85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5",
     "zsh-syntax-highlighting": "e6683f20e5c38d3e5447f45845d04ddda75d0f23"
@@ -84,7 +84,7 @@
     "iputils-tracepath": "3:20240905-3",
     "ipvsadm": "1:1.31-5",
     "jq": "1.7.1-6+deb13u4",
-    "krb5-locales": "1.21.3-5+deb13u1",
+    "krb5-locales": "1.21.3-5+deb13u2",
     "ldnsutils": "1.8.4-2+b1",
     "less": "668-1",
     "libacl1": "2.3.2-2+b1",
@@ -137,7 +137,7 @@
     "libgpg-error0": "1.51-4",
     "libgpm2": "1.20.7-11+b2",
     "libgprofng0": "2.44-3",
-    "libgssapi-krb5-2": "1.21.3-5+deb13u1",
+    "libgssapi-krb5-2": "1.21.3-5+deb13u2",
     "libhogweed6t64": "3.10.1-1",
     "libidn2-0": "2.3.8-2",
     "libio-pty-perl": "1:1.20-1+b3",
@@ -150,10 +150,10 @@
     "libjemalloc2": "5.3.0-3",
     "libjq1": "1.7.1-6+deb13u4",
     "libjson-c5": "0.18+ds-1",
-    "libk5crypto3": "1.21.3-5+deb13u1",
+    "libk5crypto3": "1.21.3-5+deb13u2",
     "libkeyutils1": "1.6.3-6",
-    "libkrb5-3": "1.21.3-5+deb13u1",
-    "libkrb5support0": "1.21.3-5+deb13u1",
+    "libkrb5-3": "1.21.3-5+deb13u2",
+    "libkrb5support0": "1.21.3-5+deb13u2",
     "libksba8": "1.6.7-2+b1",
     "liblastlog2-2": "2.41.5-0+deb13u1",
     "libldap-common": "2.6.10+dfsg-1",
@@ -248,10 +248,10 @@
     "libxmuu1": "2:1.1.3-3+b4",
     "libxtables12": "1.8.11-2",
     "libxxhash0": "0.8.3-2",
-    "libzstd1": "1.5.7+dfsg-1",
+    "libzstd1": "1.5.7+dfsg-1+deb13u1",
     "linux-sysctl-defaults": "4.12.1",
     "login": "1:4.16.0-2+really2.41.5-0+deb13u1",
-    "login.defs": "1:4.17.4-2",
+    "login.defs": "1:4.17.4-2+deb13u1",
     "lsof": "4.99.4+dfsg-2",
     "ltrace": "0.7.91~git20230705.8eabf68-4+b1",
     "mawk": "1.3.4.20250131-1",
@@ -273,7 +273,7 @@
     "openssh-client": "1:10.0p1-7+deb13u4",
     "openssl": "3.5.9-1~deb13u1",
     "openssl-provider-legacy": "3.5.9-1~deb13u1",
-    "passwd": "1:4.17.4-2",
+    "passwd": "1:4.17.4-2+deb13u1",
     "patch": "2.8-2+deb13u1",
     "perl": "5.40.1-6+deb13u1",
     "perl-base": "5.40.1-6+deb13u1",
@@ -322,6 +322,6 @@
     "zlib1g": "1:1.3.dfsg+really1.3.1-1+deb13u1",
     "zsh": "5.9-8+b25",
     "zsh-common": "5.9-8",
-    "zstd": "1.5.7+dfsg-1"
+    "zstd": "1.5.7+dfsg-1+deb13u1"
   }
 }
