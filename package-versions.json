@@ -1,13 +1,13 @@
 {
-  "fingerprint": "6ea4b8db58d4c0d76a43cab142b783be80c0b8a51ae1a65973bdcf6cf5d5aa7c",
-  "last_updated": "2026-11-29T10:08:32Z",
+  "fingerprint": "b284c138aa2787937286189710ebf62ec78929f5b8ed970e5ffbb904c00ee725",
+  "last_updated": "2026-12-06T10:11:43Z",
   "base_image": {
     "ref": "debian:trixie-slim",
     "digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0"
   },
   "git_repositories": {
-    "ohmyzsh": "e0fb74a8e229d63ad74f27f15dec8d93f2b64fee",
-    "powerlevel10k": "50a35cc8d9f1488d18fb8aea6cddcfc31189cc9f",
+    "ohmyzsh": "2dee1cb94f5221de0bc13f4f3fa3680d58207f9e",
+    "powerlevel10k": "610ca4e33874c424acf85b3a533b0a63ba92dfdb",
     "zsh-autosuggestions": "85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5",
     "zsh-syntax-highlighting": "e6683f20e5c38d3e5447f45845d04ddda75d0f23"
   },
@@ -221,7 +221,7 @@
     "libsodium23": "1.0.18-1+deb13u1",
     "libsqlite3-0": "3.46.1-7+deb13u2",
     "libssh2-1t64": "1.11.1-1+deb13u2",
-    "libssl3t64": "3.5.9-1~deb13u1",
+    "libssl3t64": "3.5.10-1~deb13u1",
     "libstdc++6": "14.2.0-19",
     "libsystemd0": "257.13-1~deb13u1",
     "libtasn1-6": "4.20.0-2+deb13u1",
@@ -271,8 +271,8 @@
     "nmap": "7.95+dfsg-3",
     "nmap-common": "7.95+dfsg-3",
     "openssh-client": "1:10.0p1-7+deb13u4",
-    "openssl": "3.5.9-1~deb13u1",
-    "openssl-provider-legacy": "3.5.9-1~deb13u1",
+    "openssl": "3.5.10-1~deb13u1",
+    "openssl-provider-legacy": "3.5.10-1~deb13u1",
     "passwd": "1:4.17.4-2+deb13u1",
     "patch": "2.8-2+deb13u1",
     "perl": "5.40.1-6+deb13u1",
