@@ -1,15 +1,15 @@
 {
-  "fingerprint": "b6ba0004ce50ccd96ad80a17f241f2ddc4d8e1674421db44c436a276ec3d892f",
-  "last_updated": "2026-12-20T07:52:59Z",
+  "fingerprint": "e3150d7ccf1327c8b0b91cc64ec845574343978a790a5d3af748765779664397",
+  "last_updated": "2026-12-27T08:36:23Z",
   "base_image": {
     "ref": "debian:trixie-slim",
-    "digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747"
+    "digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979"
   },
   "git_repositories": {
-    "ohmyzsh": "00c141115932577ef6b619e18e9238bf3ffdb283",
+    "ohmyzsh": "85eb471f60886ff4344dc7ede65b247640ccb287",
     "powerlevel10k": "00919c410b0b831044202028b0d77caa1a3a2f5a",
     "zsh-autosuggestions": "85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5",
-    "zsh-syntax-highlighting": "0c549153c86faeac6078497c9c34a4abb11da001"
+    "zsh-syntax-highlighting": "018091c7374aaa1ff5dd352e9c180fbe3dcdab28"
   },
   "packages": {
     "adduser": "3.152",
